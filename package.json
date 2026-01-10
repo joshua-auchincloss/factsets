@@ -44,7 +44,7 @@
 		"factsets": "bin/factsets"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.3.10",
+		"@biomejs/biome": "2.3.11",
 		"@types/axios": "^0.14.4",
 		"@types/bun": "^1.3.5",
 		"@types/node": "^25.0.3",
