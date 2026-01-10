@@ -66,7 +66,7 @@
 		"dist/**/*"
 	],
 	"dependencies": {
-		"@libsql/client": "^0.15.15",
+		"@libsql/client": "^0.17.0",
 		"@modelcontextprotocol/sdk": "^1.25.1",
 		"@optique/core": "^0.8.1",
 		"@optique/run": "^0.8.1",
